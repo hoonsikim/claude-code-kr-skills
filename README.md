@@ -50,6 +50,13 @@ MIT.
 
 ---
 
+## 관련 프로젝트
+
+- 🎴 [**Saju (사주) 글로벌**](https://hoonsikim.github.io/saju/) — 한국 정통 사주 무료 풀이, 4언어. zero-signup·zero-storage. AI-powered.
+- 📘 [**Claude Code 한국어 가이드**](https://hoonsikim.github.io/claude-code-kr/) — 멀티에이전트·KB·MCP·skill 심층 가이드.
+
+---
+
 <a name="english"></a>
 
 # claude-code-kr-skills (English)
@@ -74,3 +81,8 @@ Then invoke from Claude Code with `/korean-pr-summary` etc.
 ## Contributing
 
 Issues and PRs welcome — especially patterns common in the Korean dev ecosystem.
+
+## Related
+
+- 🎴 [**Saju Global**](https://hoonsikim.github.io/saju/) — authentic Korean Saju (Four Pillars of Destiny) reading, free, multilingual (EN/KO/JA/ZH). Zero signup, zero storage. AI-powered.
+- 📘 [**Claude Code Korean Guide**](https://hoonsikim.github.io/claude-code-kr/) — in-depth multi-agent / KB / MCP / skill guide.
